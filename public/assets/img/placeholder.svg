@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gambar produk belum tersedia">
+  <rect width="400" height="300" fill="#efeffa"/>
+  <g fill="none" stroke="#c3c1ea" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="148" y="104" width="104" height="98" rx="14" fill="#ffffff"/>
+    <path d="M177 110v-10a23 23 0 0 1 46 0v10"/>
+    <path d="M177 152h46"/>
+  </g>
+  <text x="200" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a88b0">BTW Mini Ecommerce</text>
+</svg>

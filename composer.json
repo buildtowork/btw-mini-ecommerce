@@ -1,0 +1,32 @@
+{
+    "name": "buildtowork/btw-mini-ecommerce",
+    "description": "BTW Mini Ecommerce - PHP 8.5 mini e-commerce with DOKU Checkout and RajaOngkir integration.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.5",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-curl": "*",
+        "ext-openssl": "*",
+        "ext-mbstring": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*",
+        "ext-xml": "*",
+        "ext-zip": "*",
+        "ext-intl": "*"
+    },
+    "suggest": {
+        "ext-gd": "Recommended for image handling (ext-imagick is also accepted)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Btw\\Ecommerce\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "platform-check": true
+    }
+}

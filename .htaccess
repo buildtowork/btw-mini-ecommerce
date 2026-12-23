@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# BTW Mini Ecommerce - root protection (used only when the document root is
+# the repository root instead of `public/`).
+#
+# Preferred setup: point the domain document root to `public/`.
+# Fallback setup: keep the document root here; this file forwards requests to
+# `public/` and blocks internal folders and sensitive files.
+# ---------------------------------------------------------------------------
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to internal folders.
+    RewriteRule ^(src|config|database|routes|views|storage|bin|docs|vendor|tests)(/|$) - [F,L]
+
+    # Block dotfiles (.env, .git, .htaccess, ...) but allow .well-known (SSL validation).
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
+    # Block sensitive file types anywhere.
+    RewriteRule \.(env|ini|log|sql|bak|lock|md|sh|ps1|dist)$ - [F,L]
+    RewriteRule ^composer\.(json|lock)$ - [F,L]
+
+    # Forward everything else into the public/ front controller directory.
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

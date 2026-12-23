@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-label="Ilustrasi belanja online">
+  <defs>
+    <linearGradient id="hero-g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5df6"/>
+      <stop offset="1" stop-color="#9a7bf7"/>
+    </linearGradient>
+    <linearGradient id="hero-g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd7a8"/>
+      <stop offset="1" stop-color="#ffb36b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="330" cy="80" r="56" fill="#e9e6ff"/>
+  <circle cx="70" cy="250" r="44" fill="#fff0dc"/>
+  <rect x="70" y="70" width="220" height="150" rx="20" fill="#ffffff" stroke="#e3e1f5" stroke-width="2"/>
+  <rect x="94" y="96" width="80" height="80" rx="14" fill="url(#hero-g1)"/>
+  <rect x="190" y="104" width="76" height="12" rx="6" fill="#d9d7ef"/>
+  <rect x="190" y="128" width="54" height="12" rx="6" fill="#e6e4f6"/>
+  <rect x="190" y="150" width="66" height="12" rx="6" fill="#e6e4f6"/>
+  <rect x="94" y="190" width="110" height="14" rx="7" fill="#cfcdf0"/>
+  <rect x="230" y="120" width="130" height="150" rx="20" fill="url(#hero-g1)"/>
+  <rect x="262" y="150" width="66" height="66" rx="16" fill="#ffffff"/>
+  <path d="M279 183h32" stroke="#5b4fe9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M295 167v32" stroke="#5b4fe9" stroke-width="7" stroke-linecap="round"/>
+  <rect x="258" y="234" width="74" height="10" rx="5" fill="#ffffff" opacity="0.7"/>
+  <circle cx="356" cy="250" r="26" fill="url(#hero-g2)"/>
+  <path d="M346 250l7 7 14-14" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

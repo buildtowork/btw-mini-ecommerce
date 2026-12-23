@@ -1,0 +1,36 @@
+# Environment & secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Logs, sessions, caches and runtime uploads
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+/storage/cache/*
+!/storage/cache/.gitkeep
+/public/uploads/*
+!/public/uploads/.htaccess
+!/public/uploads/.gitkeep
+
+# Third-party dependencies (installed on the server with Composer if needed)
+/vendor/
+
+# Database dumps and backups
+*.sql.gz
+*.sql.bak
+*.dump
+/backups/
+
+# Editor, OS and tooling
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Freebuff Desktop project metadata
+.freebuff/
