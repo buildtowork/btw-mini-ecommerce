@@ -35,7 +35,14 @@ final class HttpClient
             CURLOPT_HEADERFUNCTION => static function (CurlHandle $curl, string $line) use (&$responseHeaders): int {
                 $parts = explode(':', $line, 2);
                 if (count($parts) === 2) {
-                    $responseHeaders[strtolower(trim($parts[0]))] = trim($parts[1]);
+                    $name = strtolower(trim($parts[0]));
+                    $value = trim($parts[1]);
+                    // Combine duplicate headers (HTTP allows comma-joining) so no value is lost.
+                    if (isset($responseHeaders[$name])) {
+                        $responseHeaders[$name] .= ', ' . $value;
+                    } else {
+                        $responseHeaders[$name] = $value;
+                    }
                 }
 
                 return strlen($line);
