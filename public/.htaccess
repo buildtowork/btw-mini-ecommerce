@@ -1,6 +1,9 @@
 # ---------------------------------------------------------------------------
 # BTW Mini Ecommerce - public document root rules
 # ---------------------------------------------------------------------------
+# Use PHP 8.5 on Hostinger (LiteSpeed). Safe to keep on other servers.
+AddHandler application/x-httpd-php85 .php
+
 Options -Indexes -MultiViews
 DirectoryIndex index.php
 

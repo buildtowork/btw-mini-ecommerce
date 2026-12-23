@@ -6,6 +6,9 @@
 # Fallback setup: keep the document root here; this file forwards requests to
 # `public/` and blocks internal folders and sensitive files.
 # ---------------------------------------------------------------------------
+# Use PHP 8.5 on Hostinger (LiteSpeed). Safe to keep on other servers.
+AddHandler application/x-httpd-php85 .php
+
 Options -Indexes
 DirectoryIndex index.php
 
