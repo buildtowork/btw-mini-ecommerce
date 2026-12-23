@@ -3,7 +3,7 @@
 Toko online mini berbasis **PHP 8.5**, **MySQL/MariaDB**, dengan pembayaran **DOKU Checkout (Jokul)** dan ongkos kirim **RajaOngkir (Komerce)**.
 
 - **Author:** [Build To Work](https://www.buildto.work/)
-- **Repository:** <https://github.com/jerisariansyah/btw-mini-ecommerce>
+- **Repository:** <https://github.com/buildtowork/btw-mini-ecommerce>
 - **Target live:** <https://me.buildto.work>
 - **Runtime target:** PHP 8.5.x + MySQL + HTTPS
 

@@ -16,7 +16,7 @@ Jangan deploy perubahan yang belum lolos validasi. Jangan jalankan perintah dest
 
 Pesan commit: ringkas dan jelas, contoh `feat: tambah pencarian produk`, `fix: placeholder pencarian pada native prepare`, `docs: panduan rollback`.
 
-Repository: <https://github.com/jerisariansyah/btw-mini-ecommerce>. Autentikasi memakai SSH key atau Personal Access Token milik pemilik repository. Jangan pernah menaruh password/token di file proyek.
+Repository: <https://github.com/buildtowork/btw-mini-ecommerce>. Autentikasi memakai SSH key atau Personal Access Token milik pemilik repository. Jangan pernah menaruh password/token di file proyek.
 
 ## 3. Keamanan Repository
 
@@ -38,7 +38,7 @@ git grep -nE "DB_PASSWORD=.+|SECRET_KEY=.+|API_KEY=.+" -- ':!.env.example' ':!do
 3. **HTTPS**: aktifkan SSL di hPanel dan paksa HTTPS.
 4. **Akses**: pilih salah satu metode resmi yang tersedia di paket Anda:
    - **SSH Access** (hPanel → Advanced → SSH Access): buat akun SSH, lalu `ssh -p 65002 uXXXXX@<host>`.
-   - **Git deployment** (hPanel → Advanced → GIT): hubungkan repository GitHub `jerisariansyah/btw-mini-ecommerce`, branch `main`, folder tujuan.
+   - **Git deployment** (hPanel → Advanced → GIT): hubungkan repository GitHub `buildtowork/btw-mini-ecommerce`, branch `main`, folder tujuan.
    - **SFTP** (hPanel → Files → FTP Accounts): fallback jika SSH/Git tidak tersedia.
 5. **Lokasi file & document root**:
    - Pilihan terbaik: unggah project ke folder di luar `public_html`, misalnya `/home/uXXXX/domains/me.buildto.work/app`, lalu arahkan document root domain ke `app/public`. Semua folder internal dan `.env` otomatis tidak dapat diakses browser.
